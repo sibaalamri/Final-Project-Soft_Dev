@@ -13,4 +13,4 @@ STARS is a school trip booking system that helps students book bus seats, join w
 - Siba Alamri – Product Owner
 - Hoor Albgomi – Software Developer
 - Bailsan – QA Tester
-- Deem – QA Engineer
+- Deem Alrajhi – QA Engineer
