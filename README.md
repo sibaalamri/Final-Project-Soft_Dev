@@ -1,11 +1,16 @@
-# Final-Project-Soft_Dev
-## How to add a change
+## About
 
-1. Create your own branch from the issue, using your name.
-أنشئي فرعًا باسمك من الـ issue.
+STARS is a school trip booking system that helps students book bus seats, join waiting lists, and check their booking status.
 
-2. Commit your change and open a pull request to main. Fill in the template.
-احفظي التعديل وافتحي طلب دمج إلى main وعبّئي القالب.
+## How to use it
 
-3. Ask a teammate to review and approve it. Never merge your own pull request.
-اطلبي مراجعة زميلتك وموافقتها، ولا تدمجي طلبك بنفسك.
+1. Check if seats are available on the school bus.
+2. Book a seat at least 3 days before the trip.
+3. Check your booking status and parent consent confirmation.
+
+## Team
+
+- Siba Alamri – Product Owner
+- Hoor Albgomi – Software Developer
+- Bailsan – QA Tester
+- Deem – QA Engineer
