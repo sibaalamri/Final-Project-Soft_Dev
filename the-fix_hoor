@@ -1,0 +1,7 @@
+**Bug:** Incorrect parameter name in `booking_status()`.
+
+**Expected:** `hours_since_any_booking`
+
+**Actual:** `hours_since_booking`
+
+**Fix:** Rename the parameter and update its references in the function.
